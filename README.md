@@ -1,12 +1,60 @@
-## 🙋‍♂️ Hi there, friend
+# Patrick Mahloy
+### Software Engineer | Full-Stack Development | Systems Engineering
 
-### Toolbelt
+I build software with an emphasis on maintainability, reliability, and thoughtful engineering.
 
-| Languages | Frameworks/Libs | Pipeline | Deployment | Tools |
-| -------- | -------- | -------- | -------- | -------- |
-| <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" /> | <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /> | <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" /> | <img src="https://img.shields.io/badge/Amazon_Web_Services-FF9900?style=for-the-badge&logo=amazonwebservices&logoColor=white" /> | <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=Cursor&logoColor=white" /> |
-| <img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" /> | <img src="https://img.shields.io/badge/next%20js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" /> | <img src="https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=Playwright&logoColor=white" />  | <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" /> | <img src="https://img.shields.io/badge/iTerm2-000000?style=for-the-badge&logo=iterm2&logoColor=white" /> |
-| <img src="https://img.shields.io/badge/Rust-black?style=for-the-badge&logo=rust&logoColor=#E57324" /> | <img src="https://img.shields.io/badge/Node%20js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /> | <img src="https://img.shields.io/badge/Vitest-%236E9F18?style=for-the-badge&logo=Vitest&logoColor=%23fcd703" /> | <img src="https://img.shields.io/badge/Railway-131415?style=for-the-badge&logo=railway&logoColor=white" /> | <img src="https://img.shields.io/badge/mac%20os-000000?style=for-the-badge&logo=apple&logoColor=white" /> |  <img src="https://img.shields.io/badge/prettier-1A2C34?style=for-the-badge&logo=prettier&logoColor=F7BA3E" /> |
+My interests span full-stack application development, distributed systems, cloud infrastructure, and developer tooling.
 
-### Blog 👉  [patrickmahloy.dev/blog](https://patrickmahloy.dev/blog)
-### Projects 👇
+### Technical Skills
+
+| Area | Technologies |
+|---|---|
+| Languages | TypeScript, JavaScript, Python, Rust |
+| Frontend | React, Next.js, Vue |
+| Backend | Node.js, FastAPI, REST |
+| Databases | PostgreSQL, SQL |
+| Infrastructure | AWS, Docker, Kubernetes |
+| Testing | Jest, Vitest, Playwright, pytest |
+| Development Practices | TDD, CI/CD |
+
+### Featured Projects
+
+**Data Labeler** — Full-stack, cloud-native image annotation platform.
+
+React, TypeScript, Python, FastAPI, PostgreSQL, AWS, Kubernetes, Terraform.
+
+Demonstrates concurrency control, distributed task allocation, database integrity, automated testing, and cloud infrastructure.
+
+**Live Doc** — Real-time collaborative document editor.
+
+Next.js, TypeScript, WebSockets, Yjs, CRDTs.
+
+Demonstrates collaborative application architecture, conflict resolution, offline persistence, and property-based testing.
+
+**Bloodhound** — Networking platform for touring musicians and music industry professionals.
+
+TypeScript, React, Node.js.
+
+Demonstrates full-stack application development and product-oriented engineering.
+
+**Smolfeed** — Social feed aggregation and screen-time management application.
+
+TypeScript, Next.js.
+
+Demonstrates third-party integrations and application development.
+
+### Engineering Interests
+
+- Distributed systems and concurrency
+- Software architecture and maintainability
+- Cloud infrastructure and deployment automation
+- Automated testing and quality engineering
+- Developer productivity and tooling
+
+### Writing
+
+I occasionally write about software architecture, engineering practices, and learning new technologies.
+
+[Engineering Blog](https://www.patrickmahloy.dev/blog)
+
+[Portfolio](https://www.patrickmahloy.dev)
