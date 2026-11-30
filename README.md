@@ -1,60 +1,34 @@
 # Patrick Mahloy
-### Full-Stack Engineer
+### Senior Frontend Engineer
 
-I build software with an emphasis on maintainability, reliability, and thoughtful engineering.
+I'm a frontend engineer, and most of my days are spent in React and Node (TypeScript). I don't stop at the browser, though. I like to write the API a feature needs, optimize data fetching, and get it all deployed when a project needs it. I like owning a feature end to end; from the interface's design all the way to the database.
 
-My interests span full-stack application development, distributed systems, cloud infrastructure, and developer tooling.
+What I care about most is the stuff people don't notice when it's working: state that stays predictable, interfaces that fail gracefully or at least behave when the network doesn't, and tests that catch regressions before the SME of 10+ years does. The areas of interest I keep coming back to for further education are distributed systems, deployment automation, and developer tooling.
 
-### Technical Skills
+## What I work with
 
-| Area | Technologies |
-|---|---|
-| Languages | TypeScript, JavaScript, Python, Rust |
-| Frontend | React, Next.js, Vue |
-| Backend | Node.js, FastAPI, REST |
-| Databases | PostgreSQL, SQL |
-| Infrastructure | AWS, Docker, Kubernetes |
-| Testing | Jest, Vitest, Playwright, pytest |
-| Development Practices | TDD, CI/CD |
+- **Languages:** JavaScript, TypeScript, Python, Rust
+- **Frontend:** React, Next.js, Vue
+- **Backend:** Node.js, FastAPI, Axum, REST, PostgreSQL
+- **Infrastructure:** AWS, Docker, Kubernetes, Terraform, CI/CD
+- **Testing:** Vitest, Playwright, pytest, TDD
 
-### Featured Projects
+## Things I've built
 
-**Data Labeler** — Full-stack, cloud-native image annotation platform.
+### Data Labeler
+A cloud-native image annotation platform, built end to end. A React and TypeScript frontend talks to a FastAPI service backed by PostgreSQL, and the whole thing runs on AWS and Kubernetes with Terraform. The interesting problems were concurrency control, distributing work across workers, and keeping database state consistent.
 
-React, TypeScript, Python, FastAPI, PostgreSQL, AWS, Kubernetes, Terraform.
+### Live Doc
+A real-time collaborative document editor built with Next.js, WebSockets, and Yjs for CRDT-based syncing. The hard parts were resolving conflicts when people edit the same text and making sure edits survive while offline. I used property-based tests to check the merge behavior.
 
-Demonstrates concurrency control, distributed task allocation, database integrity, automated testing, and cloud infrastructure.
+### Bloodhound
+A networking platform for touring musicians and people in the music industry, written in TypeScript with React and Node.js. It's the most product-focused of the projects here.
 
-**Live Doc** — Real-time collaborative document editor.
+### Smolfeed
+An app that pulls social feeds into one place and helps you manage screen time. It's built with TypeScript and Next.js around a set of third-party integrations. One feed to help you break the habit of scrolling.
 
-Next.js, TypeScript, WebSockets, Yjs, CRDTs.
+## Writing
 
-Demonstrates collaborative application architecture, conflict resolution, offline persistence, and property-based testing.
+I write now and then about my project work, engineering habits, and what it's actually like to adopt a new tool.
 
-**Bloodhound** — Networking platform for touring musicians and music industry professionals.
-
-TypeScript, React, Node.js.
-
-Demonstrates full-stack application development and product-oriented engineering.
-
-**Smolfeed** — Social feed aggregation and screen-time management application.
-
-TypeScript, Next.js.
-
-Demonstrates third-party integrations and application development.
-
-### Engineering Interests
-
-- Distributed systems and concurrency
-- Software architecture and maintainability
-- Cloud infrastructure and deployment automation
-- Automated testing and quality engineering
-- Developer productivity and tooling
-
-### Writing
-
-I occasionally write about software architecture, engineering practices, and learning new technologies.
-
-[Engineering Blog](https://www.patrickmahloy.dev/blog)
-
-[Portfolio](https://www.patrickmahloy.dev)
+[Engineering Blog](https://www.patrickmahloy.dev/blog) · [Portfolio](https://www.patrickmahloy.dev)
