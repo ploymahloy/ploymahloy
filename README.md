@@ -1,7 +1,7 @@
 # Patrick Mahloy
 ### Senior Frontend Engineer
 
-I'm a frontend engineer, and most of my days are spent in React and Node (TypeScript). I don't stop at the browser, though. I like to write the API a feature needs, optimize data fetching, and get it all deployed when a project needs it. I like owning a feature end to end; from the interface's design all the way to the database.
+Though most of my days are spent in React and Node (TypeScript), I don't stop at the browser. I like to write the API a feature needs, optimize data fetching, and get it all deployed when a project needs it. I like owning a feature end to end; from the interface's design all the way to the database.
 
 What I care about most is the stuff people don't notice when it's working: state that stays predictable, interfaces that fail gracefully or at least behave when the network doesn't, and tests that catch regressions before the SME of 10+ years does. The areas of interest I keep coming back to for further education are distributed systems, deployment automation, and developer tooling.
 
