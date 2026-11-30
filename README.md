@@ -1,5 +1,5 @@
 # Patrick Mahloy
-### Software Engineer | Full-Stack Development | Systems Engineering
+### Full-Stack Engineer
 
 I build software with an emphasis on maintainability, reliability, and thoughtful engineering.
 
