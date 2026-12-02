@@ -1,5 +1,5 @@
 # Patrick Mahloy
-### Senior Frontend Engineer
+### Senior Software Engineer
 
 Though most of my days are spent in React and Node (TypeScript), I don't stop at the browser. I like to write the API a feature needs, optimize data fetching, and get it all deployed when a project needs it. I like owning a feature end to end; from the interface's design all the way to the database.
 
